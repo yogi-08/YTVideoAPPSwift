@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F4C8EF9F2EC8AB9C00E00C83 /* YouTubePlayerKit in Frameworks */ = {isa = PBXBuildFile; productRef = F4C8EF9E2EC8AB9C00E00C83 /* YouTubePlayerKit */; };
+		F4D213692EC2392700789499 /* Config.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = F4D213682EC2392700789499 /* Config.xcconfig */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F4D2132E2EC22EBF00789499 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4D213182EC22EBB00789499 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4D2131F2EC22EBB00789499;
+			remoteInfo = YTVideoAPP;
+		};
+		F4D213382EC22EBF00789499 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4D213182EC22EBB00789499 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4D2131F2EC22EBB00789499;
+			remoteInfo = YTVideoAPP;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F4D213202EC22EBB00789499 /* YTVideoAPP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YTVideoAPP.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4D2132D2EC22EBF00789499 /* YTVideoAPPTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YTVideoAPPTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4D213372EC22EBF00789499 /* YTVideoAPPUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YTVideoAPPUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4D213682EC2392700789499 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F4D2136B2EC23A1700789499 /* Exceptions for "YTVideoAPP" folder in "YTVideoAPP" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F4D2131F2EC22EBB00789499 /* YTVideoAPP */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F4D213222EC22EBB00789499 /* YTVideoAPP */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F4D2136B2EC23A1700789499 /* Exceptions for "YTVideoAPP" folder in "YTVideoAPP" target */,
+			);
+			path = YTVideoAPP;
+			sourceTree = "<group>";
+		};
+		F4D213302EC22EBF00789499 /* YTVideoAPPTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = YTVideoAPPTests;
+			sourceTree = "<group>";
+		};
+		F4D2133A2EC22EBF00789499 /* YTVideoAPPUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = YTVideoAPPUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F4D2131D2EC22EBB00789499 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4C8EF9F2EC8AB9C00E00C83 /* YouTubePlayerKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D2132A2EC22EBF00789499 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D213342EC22EBF00789499 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F4D213172EC22EBB00789499 = {
+			isa = PBXGroup;
+			children = (
+				F4D213682EC2392700789499 /* Config.xcconfig */,
+				F4D213222EC22EBB00789499 /* YTVideoAPP */,
+				F4D213302EC22EBF00789499 /* YTVideoAPPTests */,
+				F4D2133A2EC22EBF00789499 /* YTVideoAPPUITests */,
+				F4D213212EC22EBB00789499 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F4D213212EC22EBB00789499 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4D213202EC22EBB00789499 /* YTVideoAPP.app */,
+				F4D2132D2EC22EBF00789499 /* YTVideoAPPTests.xctest */,
+				F4D213372EC22EBF00789499 /* YTVideoAPPUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F4D2131F2EC22EBB00789499 /* YTVideoAPP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4D213412EC22EBF00789499 /* Build configuration list for PBXNativeTarget "YTVideoAPP" */;
+			buildPhases = (
+				F4D2131C2EC22EBB00789499 /* Sources */,
+				F4D2131D2EC22EBB00789499 /* Frameworks */,
+				F4D2131E2EC22EBB00789499 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F4D213222EC22EBB00789499 /* YTVideoAPP */,
+			);
+			name = YTVideoAPP;
+			packageProductDependencies = (
+				F4C8EF9E2EC8AB9C00E00C83 /* YouTubePlayerKit */,
+			);
+			productName = YTVideoAPP;
+			productReference = F4D213202EC22EBB00789499 /* YTVideoAPP.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F4D2132C2EC22EBF00789499 /* YTVideoAPPTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4D213442EC22EBF00789499 /* Build configuration list for PBXNativeTarget "YTVideoAPPTests" */;
+			buildPhases = (
+				F4D213292EC22EBF00789499 /* Sources */,
+				F4D2132A2EC22EBF00789499 /* Frameworks */,
+				F4D2132B2EC22EBF00789499 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4D2132F2EC22EBF00789499 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F4D213302EC22EBF00789499 /* YTVideoAPPTests */,
+			);
+			name = YTVideoAPPTests;
+			packageProductDependencies = (
+			);
+			productName = YTVideoAPPTests;
+			productReference = F4D2132D2EC22EBF00789499 /* YTVideoAPPTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F4D213362EC22EBF00789499 /* YTVideoAPPUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4D213472EC22EBF00789499 /* Build configuration list for PBXNativeTarget "YTVideoAPPUITests" */;
+			buildPhases = (
+				F4D213332EC22EBF00789499 /* Sources */,
+				F4D213342EC22EBF00789499 /* Frameworks */,
+				F4D213352EC22EBF00789499 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4D213392EC22EBF00789499 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F4D2133A2EC22EBF00789499 /* YTVideoAPPUITests */,
+			);
+			name = YTVideoAPPUITests;
+			packageProductDependencies = (
+			);
+			productName = YTVideoAPPUITests;
+			productReference = F4D213372EC22EBF00789499 /* YTVideoAPPUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F4D213182EC22EBB00789499 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					F4D2131F2EC22EBB00789499 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					F4D2132C2EC22EBF00789499 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F4D2131F2EC22EBB00789499;
+					};
+					F4D213362EC22EBF00789499 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F4D2131F2EC22EBB00789499;
+					};
+				};
+			};
+			buildConfigurationList = F4D2131B2EC22EBB00789499 /* Build configuration list for PBXProject "YTVideoAPP" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F4D213172EC22EBB00789499;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F4C8EF9D2EC8AB9C00E00C83 /* XCRemoteSwiftPackageReference "YouTubePlayerKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F4D213212EC22EBB00789499 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F4D2131F2EC22EBB00789499 /* YTVideoAPP */,
+				F4D2132C2EC22EBF00789499 /* YTVideoAPPTests */,
+				F4D213362EC22EBF00789499 /* YTVideoAPPUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4D2131E2EC22EBB00789499 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4D213692EC2392700789499 /* Config.xcconfig in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D2132B2EC22EBF00789499 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D213352EC22EBF00789499 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F4D2131C2EC22EBB00789499 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D213292EC22EBF00789499 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D213332EC22EBF00789499 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F4D2132F2EC22EBF00789499 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4D2131F2EC22EBB00789499 /* YTVideoAPP */;
+			targetProxy = F4D2132E2EC22EBF00789499 /* PBXContainerItemProxy */;
+		};
+		F4D213392EC22EBF00789499 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4D2131F2EC22EBB00789499 /* YTVideoAPP */;
+			targetProxy = F4D213382EC22EBF00789499 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F4D2133F2EC22EBF00789499 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F4D213682EC2392700789499 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F4D213402EC22EBF00789499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F4D213682EC2392700789499 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F4D213422EC22EBF00789499 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YTVideoAPP/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ytvideo.YTVideoAPP;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F4D213432EC22EBF00789499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YTVideoAPP/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ytvideo.YTVideoAPP;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F4D213452EC22EBF00789499 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ytvideo.YTVideoAPPTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/YTVideoAPP.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/YTVideoAPP";
+			};
+			name = Debug;
+		};
+		F4D213462EC22EBF00789499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ytvideo.YTVideoAPPTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/YTVideoAPP.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/YTVideoAPP";
+			};
+			name = Release;
+		};
+		F4D213482EC22EBF00789499 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ytvideo.YTVideoAPPUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = YTVideoAPP;
+			};
+			name = Debug;
+		};
+		F4D213492EC22EBF00789499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ytvideo.YTVideoAPPUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = YTVideoAPP;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F4D2131B2EC22EBB00789499 /* Build configuration list for PBXProject "YTVideoAPP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4D2133F2EC22EBF00789499 /* Debug */,
+				F4D213402EC22EBF00789499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4D213412EC22EBF00789499 /* Build configuration list for PBXNativeTarget "YTVideoAPP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4D213422EC22EBF00789499 /* Debug */,
+				F4D213432EC22EBF00789499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4D213442EC22EBF00789499 /* Build configuration list for PBXNativeTarget "YTVideoAPPTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4D213452EC22EBF00789499 /* Debug */,
+				F4D213462EC22EBF00789499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4D213472EC22EBF00789499 /* Build configuration list for PBXNativeTarget "YTVideoAPPUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4D213482EC22EBF00789499 /* Debug */,
+				F4D213492EC22EBF00789499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F4C8EF9D2EC8AB9C00E00C83 /* XCRemoteSwiftPackageReference "YouTubePlayerKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SvenTiigi/YouTubePlayerKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F4C8EF9E2EC8AB9C00E00C83 /* YouTubePlayerKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F4C8EF9D2EC8AB9C00E00C83 /* XCRemoteSwiftPackageReference "YouTubePlayerKit" */;
+			productName = YouTubePlayerKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F4D213182EC22EBB00789499 /* Project object */;
+}
